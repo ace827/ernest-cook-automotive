@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ernest Cook Automotive | Trusted Auto Repair in Austell, GA</title>
+  <meta name="description" content="Ernest Cook Automotive in Austell, GA — honest pricing, expert repairs, all makes & models. Call (678) 464-0571. Mon–Fri 9AM–6PM." />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== CSS VARIABLES ===== */
+    :root {
+      --ink:    #161210;
+      --ink2:   #1f1917;
+      --ink3:   #2a2220;
+      --orange: #e05c1a;
+      --orange2:#f97316;
+      --orange3:#c44d12;
+      --off:    #faf8f5;
+      --warm:   #f0ede8;
+      --border: #e5e0d8;
+      --mid:    #9c9188;
+      --dark:   #3d3530;
+      --card:   #f5f2ee;
+      --white:  #ffffff;
+      --radius: 10px;
+      --shadow: 0 4px 24px rgba(22,18,16,.10);
+      --shadow-lg: 0 12px 48px rgba(22,18,16,.16);
+    }
+
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1,h2,h3,h4,h5,h6 {
+      font-family: 'Raleway', sans-serif;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+    }
+    .label {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .section-title.light { color: var(--white); }
+
+    /* ===== LAYOUT ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    section { padding: 96px 0; }
+    section.tight { padding: 64px 0; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: .9rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all .2s;
+      border: 2px solid transparent;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      border-color: var(--orange);
+    }
+    .btn-primary:hover { background: var(--orange2); border-color: var(--orange2); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(224,92,26,.35); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255,255,255,.5);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,.1); border-color: var(--white); }
+    .btn-dark {
+      background: var(--ink);
+      color: var(--white);
+      border-color: var(--ink);
+    }
+    .btn-dark:hover { background: var(--ink2); }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    /* ===== TOP BAR ===== */
+    #topbar {
+      background: var(--ink);
+      color: rgba(255,255,255,.7);
+      font-size: .8rem;
+      padding: 8px 0;
+    }
+    #topbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    #topbar .meta {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    #topbar .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    #topbar .meta-item svg { width: 14px; height: 14px; color: var(--orange); }
+    #topbar a.cta-top {
+      background: var(--orange);
+      color: var(--white);
+      padding: 6px 16px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: .8rem;
+      transition: background .2s;
+    }
+    #topbar a.cta-top:hover { background: var(--orange2); }
+
+    /* ===== NAV ===== */
+    #nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(22,18,16,.08);
+    }
+    #nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      background: var(--orange);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-mark svg { width: 24px; height: 24px; color: var(--white); }
+    .logo-text { line-height: 1.1; }
+    .logo-text strong {
+      display: block;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+    .logo-text span {
+      font-size: .72rem;
+      color: var(--mid);
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-links a {
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--dark);
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--orange); }
+    .nav-cta { display: flex; align-items: center; gap: 10px; }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+      background: none;
+      border: none;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--ink);
+      border-radius: 2px;
+      transition: all .3s;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: var(--ink);
+      z-index: 200;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Raleway', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .mobile-menu a:hover { color: var(--orange); }
+    .mobile-menu .close-btn {
+      position: absolute;
+      top: 20px; right: 20px;
+      background: none; border: none;
+      color: var(--white); font-size: 2rem;
+      cursor: pointer;
+    }
+    .mobile-menu .btn { margin-top: 8px; }
+
+    /* ===== HERO ===== */
+    #hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      padding: 80px 0;
+      overflow: hidden;
+    }
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1920&q=85');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, rgba(22,18,16,.92) 0%, rgba(22,18,16,.7) 50%, rgba(22,18,16,.45) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 48px;
+      align-items: center;
+      width: 100%;
+    }
+    .hero-text { max-width: 620px; }
+    .hero-text .label { color: var(--orange); margin-bottom: 16px; }
+    .hero-text h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 20px;
+      line-height: 1.05;
+    }
+    .hero-text h1 span { color: var(--orange); }
+    .hero-text p {
+      color: rgba(255,255,255,.78);
+      font-size: 1.05rem;
+      margin-bottom: 32px;
+      max-width: 480px;
+      line-height: 1.7;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-stars {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+    }
+    .stars-row { display: flex; gap: 2px; }
+    .stars-row svg { width: 18px; height: 18px; color: #f59e0b; fill: #f59e0b; }
+    .hero-stars p { color: rgba(255,255,255,.7); font-size: .85rem; }
+    .hero-stars strong { color: var(--white); }
+    .hero-card {
+      background: rgba(255,255,255,.06);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 14px;
+      padding: 28px 24px;
+      min-width: 220px;
+      color: var(--white);
+    }
+    .hero-card-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .hero-card-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .hero-card-item:first-child { padding-top: 0; }
+    .hero-card-icon {
+      width: 36px; height: 36px;
+      background: rgba(224,92,26,.2);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero-card-icon svg { width: 18px; height: 18px; color: var(--orange); }
+    .hero-card-item h4 { font-size: .78rem; font-weight: 700; font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: .06em; opacity: .6; margin-bottom: 2px; }
+    .hero-card-item p { font-size: .88rem; font-weight: 600; line-height: 1.4; }
+
+    /* ===== STATS BAND ===== */
+    #stats {
+      background: var(--orange);
+      padding: 40px 0;
+    }
+    #stats .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+    }
+    .stat-item {
+      text-align: center;
+      padding: 16px 24px;
+      border-right: 1px solid rgba(255,255,255,.25);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Raleway', sans-serif;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .stat-label {
+      font-size: .82rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.8);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    /* ===== HOW IT WORKS ===== */
+    #how { background: var(--off); }
+    #how .section-header { text-align: center; margin-bottom: 64px; }
+    #how .section-header p { color: var(--mid); max-width: 480px; margin: 12px auto 0; }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+    .steps::before {
+      content: '';
+      position: absolute;
+      top: 38px;
+      left: calc(12.5% + 8px);
+      right: calc(12.5% + 8px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--orange), var(--orange2));
+      z-index: 0;
+    }
+    .step {
+      text-align: center;
+      padding: 0 16px;
+      position: relative;
+      z-index: 1;
+    }
+    .step-num {
+      width: 76px; height: 76px;
+      background: var(--white);
+      border: 3px solid var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 900;
+      font-size: 1.6rem;
+      color: var(--orange);
+      box-shadow: var(--shadow);
+    }
+    .step h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .step p { font-size: .85rem; color: var(--mid); line-height: 1.6; }
+
+    /* ===== SERVICES ===== */
+    #services .section-header { margin-bottom: 56px; }
+    #services .section-header p { color: var(--mid); max-width: 520px; margin-top: 12px; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      border: 1px solid var(--border);
+      transition: all .25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transition: transform .25s;
+      transform-origin: left;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: transparent; }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 52px; height: 52px;
+      background: rgba(224,92,26,.1);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px;
+      color: var(--orange);
+    }
+    .service-icon svg { width: 26px; height: 26px; }
+    .service-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .service-card > p { font-size: .85rem; color: var(--mid); margin-bottom: 16px; line-height: 1.6; }
+    .service-list { display: flex; flex-direction: column; gap: 6px; }
+    .service-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .82rem;
+      color: var(--dark);
+      font-weight: 500;
+    }
+    .service-list li svg { width: 14px; height: 14px; color: var(--orange); flex-shrink: 0; }
+
+    /* ===== WHY INDEPENDENT ===== */
+    #why { background: var(--ink); }
+    #why .section-header { margin-bottom: 56px; }
+    #why .section-header p { color: rgba(255,255,255,.55); max-width: 520px; margin-top: 12px; }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .why-card {
+      border-radius: var(--radius);
+      padding: 36px 32px;
+    }
+    .why-card.bad {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+    }
+    .why-card.good {
+      background: rgba(224,92,26,.12);
+      border: 1px solid rgba(224,92,26,.3);
+    }
+    .why-card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .why-card.good .why-card-header { border-bottom-color: rgba(224,92,26,.2); }
+    .why-card-header svg { width: 24px; height: 24px; }
+    .why-card.bad .why-card-header svg { color: rgba(255,255,255,.3); }
+    .why-card.good .why-card-header svg { color: var(--orange); }
+    .why-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .why-card.bad h3 { color: rgba(255,255,255,.5); }
+    .why-list { display: flex; flex-direction: column; gap: 14px; }
+    .why-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .88rem;
+      line-height: 1.5;
+    }
+    .why-card.bad .why-list li { color: rgba(255,255,255,.4); }
+    .why-card.good .why-list li { color: rgba(255,255,255,.85); }
+    .why-list li svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 1px; }
+    .why-card.bad .why-list li svg { color: rgba(255,90,90,.6); }
+    .why-card.good .why-list li svg { color: var(--orange); }
+
+    /* ===== ABOUT ===== */
+    #about { background: var(--warm); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .about-img-wrap {
+      position: relative;
+    }
+    .about-img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+    }
+    .about-badge {
+      position: absolute;
+      bottom: -16px;
+      right: -16px;
+      background: var(--orange);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+    }
+    .about-badge strong {
+      display: block;
+      font-family: 'Raleway', sans-serif;
+      font-size: 2rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .about-badge span { font-size: .78rem; font-weight: 600; opacity: .85; }
+    .about-text .label { margin-bottom: 12px; }
+    .about-text h2 { margin-bottom: 16px; }
+    .about-text p { color: var(--dark); line-height: 1.75; margin-bottom: 12px; font-size: .95rem; }
+    .about-checks { margin-top: 28px; display: flex; flex-direction: column; gap: 12px; }
+    .about-checks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .9rem;
+      color: var(--dark);
+      font-weight: 500;
+    }
+    .about-checks li svg { width: 20px; height: 20px; color: var(--orange); flex-shrink: 0; margin-top: 1px; }
+
+    /* ===== REVIEWS ===== */
+    #reviews { background: var(--ink2); }
+    #reviews .section-header { text-align: center; margin-bottom: 16px; }
+    #reviews .section-header p { color: rgba(255,255,255,.5); margin-top: 10px; }
+    .review-stars-header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 48px;
+    }
+    .review-stars-header .stars-row svg { width: 22px; height: 22px; }
+    .review-stars-header span { color: rgba(255,255,255,.6); font-size: .9rem; }
+    .review-stars-header strong { color: var(--white); font-size: 1.1rem; }
+    .pullquote {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.1);
+      border-left: 4px solid var(--orange);
+      border-radius: var(--radius);
+      padding: 40px 48px;
+      margin-bottom: 48px;
+    }
+    .pullquote blockquote {
+      font-family: 'Raleway', sans-serif;
+      font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+    .pullquote cite {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-style: normal;
+      color: rgba(255,255,255,.6);
+      font-size: .85rem;
+    }
+    .pullquote cite strong { color: var(--white); }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: border-color .2s;
+    }
+    .review-card:hover { border-color: rgba(224,92,26,.3); }
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .reviewer-info strong { display: block; color: var(--white); font-size: .9rem; margin-bottom: 2px; }
+    .reviewer-info span { color: rgba(255,255,255,.4); font-size: .75rem; }
+    .review-card-stars { display: flex; gap: 2px; }
+    .review-card-stars svg { width: 14px; height: 14px; color: #f59e0b; fill: #f59e0b; }
+    .review-card p { font-size: .84rem; color: rgba(255,255,255,.65); line-height: 1.65; }
+
+    /* ===== FAQ ===== */
+    #faq { background: var(--off); }
+    #faq .section-header { margin-bottom: 48px; }
+    #faq .section-header p { color: var(--mid); max-width: 480px; margin-top: 12px; }
+    .faq-list { max-width: 800px; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      font-family: 'Raleway', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+      transition: color .2s;
+    }
+    .faq-q:hover { color: var(--orange); }
+    .faq-q svg {
+      width: 22px; height: 22px;
+      flex-shrink: 0;
+      color: var(--orange);
+      transition: transform .3s;
+    }
+    .faq-item.open .faq-q svg { transform: rotate(180deg); }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease;
+    }
+    .faq-a-inner {
+      padding-bottom: 22px;
+      font-size: .92rem;
+      color: var(--dark);
+      line-height: 1.75;
+    }
+
+    /* ===== SERVICE AREA ===== */
+    #area { background: var(--white); }
+    #area .section-header { margin-bottom: 48px; }
+    #area .section-header p { color: var(--mid); max-width: 500px; margin-top: 12px; }
+    .area-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .area-map-card {
+      background: var(--ink);
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .area-map-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80');
+      background-size: cover;
+      background-position: center;
+      opacity: .25;
+    }
+    .area-map-content {
+      position: relative;
+      text-align: center;
+      color: var(--white);
+      padding: 24px;
+    }
+    .area-map-content svg { width: 48px; height: 48px; color: var(--orange); margin: 0 auto 12px; }
+    .area-map-content h3 { font-size: 1.4rem; font-weight: 900; margin-bottom: 6px; }
+    .area-map-content p { font-size: .85rem; opacity: .65; }
+    .area-neighborhoods {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .neighborhood {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .neighborhood strong { font-size: .88rem; font-weight: 700; color: var(--ink); }
+    .neighborhood span {
+      font-size: .75rem;
+      color: var(--orange);
+      font-weight: 700;
+      background: rgba(224,92,26,.08);
+      padding: 3px 8px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    /* ===== CTA BAND ===== */
+    #cta-band {
+      background: var(--orange);
+      padding: 64px 0;
+      text-align: center;
+    }
+    #cta-band h2 {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    #cta-band p { color: rgba(255,255,255,.8); margin-bottom: 28px; }
+    .cta-phone {
+      font-family: 'Raleway', sans-serif;
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 900;
+      color: var(--white);
+      display: block;
+      margin-bottom: 24px;
+      transition: opacity .2s;
+    }
+    .cta-phone:hover { opacity: .85; }
+    #cta-band .hours-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.15);
+      border-radius: 40px;
+      padding: 8px 20px;
+      font-size: .85rem;
+      color: rgba(255,255,255,.9);
+      font-weight: 600;
+    }
+    #cta-band .hours-note svg { width: 16px; height: 16px; }
+
+    /* ===== CONTACT ===== */
+    #contact { background: var(--warm); }
+    #contact .section-header { margin-bottom: 56px; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 56px;
+    }
+    .hours-table { width: 100%; border-collapse: collapse; margin-top: 24px; }
+    .hours-table tr td {
+      padding: 10px 0;
+      font-size: .9rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .hours-table tr:last-child td { border-bottom: none; }
+    .hours-table td:first-child { color: var(--dark); font-weight: 600; }
+    .hours-table td:last-child { text-align: right; color: var(--mid); }
+    .hours-table .open td:last-child { color: #16a34a; font-weight: 700; }
+    .contact-info-items { margin-top: 28px; display: flex; flex-direction: column; gap: 16px; }
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .contact-info-icon {
+      width: 38px; height: 38px;
+      background: rgba(224,92,26,.1);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      color: var(--orange);
+    }
+    .contact-info-icon svg { width: 18px; height: 18px; }
+    .contact-info-item h4 { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--mid); margin-bottom: 2px; }
+    .contact-info-item p { font-size: .9rem; color: var(--dark); font-weight: 500; }
+    .contact-form-wrap {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 40px 36px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+    .contact-form-wrap h3 {
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+    .contact-form-wrap p { color: var(--mid); font-size: .88rem; margin-bottom: 28px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: .78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--mid);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+      font-size: .9rem;
+      color: var(--ink);
+      background: var(--white);
+      transition: border-color .2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { border-color: var(--orange); }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-submit { width: 100%; padding: 15px; font-size: 1rem; }
+
+    /* ===== FOOTER ===== */
+    #footer { background: var(--ink); color: rgba(255,255,255,.6); padding: 72px 0 32px; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-brand .logo-mark { margin-bottom: 16px; }
+    .footer-brand .logo-mark svg { color: var(--white); }
+    .footer-brand h3 {
+      font-family: 'Raleway', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .footer-brand .tagline {
+      font-size: .8rem;
+      color: rgba(255,255,255,.4);
+      margin-bottom: 16px;
+    }
+    .footer-brand p { font-size: .85rem; line-height: 1.7; }
+    .footer-phone {
+      display: block;
+      margin-top: 16px;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--orange);
+    }
+    .footer-col h4 {
+      font-size: .78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: rgba(255,255,255,.4);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a {
+      font-size: .88rem;
+      color: rgba(255,255,255,.55);
+      transition: color .2s;
+    }
+    .footer-col ul li a:hover { color: var(--orange); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: .8rem;
+    }
+    .footer-bottom span { color: rgba(255,255,255,.3); }
+    .footer-stars { display: flex; align-items: center; gap: 6px; }
+    .footer-stars svg { width: 14px; height: 14px; fill: #f59e0b; color: #f59e0b; }
+
+    /* ===== REVEAL ANIMATIONS ===== */
+    .reveal, .rl, .rr {
+      opacity: 0;
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal { transform: translateY(30px); }
+    .rl { transform: translateX(-40px); }
+    .rr { transform: translateX(40px); }
+    .reveal.in, .rl.in, .rr.in { opacity: 1; transform: none; }
+    .d1 { transition-delay: .1s; }
+    .d2 { transition-delay: .2s; }
+    .d3 { transition-delay: .3s; }
+    .d4 { transition-delay: .4s; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    }
+    @media (max-width: 768px) {
+      section { padding: 64px 0; }
+      .nav-links, .nav-cta .btn { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { grid-template-columns: 1fr; }
+      .hero-card { display: none; }
+      #stats .container { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+      .steps { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+      .steps::before { display: none; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-img-wrap { display: none; }
+      .reviews-grid { grid-template-columns: 1fr 1fr; }
+      .area-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      #topbar .meta { gap: 12px; }
+    }
+    @media (max-width: 480px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .area-neighborhoods { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== SVG SPRITE ===== -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+  </symbol>
+  <symbol id="i-star" viewBox="0 0 24 24">
+    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="20 6 9 17 4 12"/>
+  </symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+  </symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+  </symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/>
+  </symbol>
+  <symbol id="i-brake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="14.83" y1="9.17" x2="18.36" y2="5.64"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/>
+  </symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/>
+  </symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="6" width="18" height="12" rx="2"/><line x1="23" y1="13" x2="23" y2="11"/><line x1="7" y1="12" x2="11" y2="12"/><line x1="9" y1="10" x2="9" y2="14"/>
+  </symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="8"/><line x1="12" y1="16" x2="12" y2="22"/><line x1="2" y1="12" x2="8" y2="12"/><line x1="16" y1="12" x2="22" y2="12"/>
+  </symbol>
+  <symbol id="i-inspect" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+  </symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+  </symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/>
+  </symbol>
+  <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+  </symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="6 9 12 15 18 9"/>
+  </symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+  </symbol>
+</svg>
+
+<!-- ===== MOBILE MENU ===== -->
+<nav class="mobile-menu" id="mobileMenu">
+  <button class="close-btn" onclick="toggleMenu()" aria-label="Close menu">&#215;</button>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="tel:6784640571" class="btn btn-primary">
+    <svg><use href="#i-phone"/></svg>(678) 464-0571
+  </a>
+</nav>
+
+<!-- ===== TOP BAR ===== -->
+<div id="topbar">
+  <div class="container">
+    <div class="meta">
+      <div class="meta-item">
+        <svg><use href="#i-pin"/></svg>
+        <span>4712 Austell Powder Springs Rd SW, Austell, GA 30106</span>
+      </div>
+      <div class="meta-item">
+        <svg><use href="#i-clock"/></svg>
+        <span>Mon–Fri: 9:00 AM – 6:00 PM</span>
+      </div>
+    </div>
+    <a href="tel:6784640571" class="cta-top">(678) 464-0571</a>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header id="nav">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <div class="logo-mark">
+        <svg><use href="#i-wrench"/></svg>
+      </div>
+      <div class="logo-text">
+        <strong>Ernest Cook Automotive</strong>
+        <span>Austell, GA · Est. Local Trusted Shop</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:6784640571" class="btn btn-primary">
+        <svg><use href="#i-phone"/></svg>
+        Call Now
+      </a>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-img"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text reveal">
+        <p class="label">Trusted Auto Repair · Austell, GA</p>
+        <h1>Your Car Fixed Right,<br/><span>The First Time.</span></h1>
+        <p>Ernest Cook Automotive brings decades of expertise and old-school honesty to every repair. Fair prices, clear communication, and work you can trust — all makes and models welcome.</p>
+        <div class="hero-actions">
+          <a href="tel:6784640571" class="btn btn-primary">
+            <svg><use href="#i-phone"/></svg>Call (678) 464-0571
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Request a Callback
+          </a>
+        </div>
+        <div class="hero-stars">
+          <div class="stars-row">
+            <svg><use href="#i-star"/></svg>
+            <svg><use href="#i-star"/></svg>
+            <svg><use href="#i-star"/></svg>
+            <svg><use href="#i-star"/></svg>
+            <svg><use href="#i-star"/></svg>
+          </div>
+          <p><strong>4.5 Stars</strong> · 110+ Google Reviews</p>
+        </div>
+      </div>
+      <div class="hero-card reveal d2">
+        <div class="hero-card-item">
+          <div class="hero-card-icon"><svg><use href="#i-pin"/></svg></div>
+          <div>
+            <h4>Location</h4>
+            <p>4712 Austell Powder<br/>Springs Rd SW, Austell</p>
+          </div>
+        </div>
+        <div class="hero-card-item">
+          <div class="hero-card-icon"><svg><use href="#i-clock"/></svg></div>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon – Fri<br/>9:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+        <div class="hero-card-item">
+          <div class="hero-card-icon"><svg><use href="#i-phone"/></svg></div>
+          <div>
+            <h4>Call Us</h4>
+            <p>(678) 464-0571</p>
+          </div>
+        </div>
+        <div class="hero-card-item">
+          <div class="hero-card-icon"><svg><use href="#i-shield"/></svg></div>
+          <div>
+            <h4>Accreditation</h4>
+            <p>BBB A+ Rated<br/>Business</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section id="stats">
+  <div class="container">
+    <div class="stat-item reveal d1">
+      <div class="stat-num">4.5<span style="font-size:60%">★</span></div>
+      <div class="stat-label">Google Rating</div>
+    </div>
+    <div class="stat-item reveal d2">
+      <div class="stat-num" data-count="110">0</div>
+      <div class="stat-label">Google Reviews</div>
+    </div>
+    <div class="stat-item reveal d3">
+      <div class="stat-num">All</div>
+      <div class="stat-label">Makes &amp; Models</div>
+    </div>
+    <div class="stat-item reveal d4">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Honest Pricing</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section id="how">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label">Our Process</p>
+      <h2 class="section-title">Simple. Transparent. Done Right.</h2>
+      <p>We keep you informed every step of the way — no surprises, no pressure.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal d1">
+        <div class="step-num">1</div>
+        <h3>Call or Drop In</h3>
+        <p>Give us a call or bring your vehicle by Mon–Fri, 9 AM – 6 PM. No appointment pressure — we work with your schedule.</p>
+      </div>
+      <div class="step reveal d2">
+        <div class="step-num">2</div>
+        <h3>Honest Diagnosis</h3>
+        <p>We thoroughly inspect your vehicle and explain exactly what's wrong — in plain English, not shop jargon.</p>
+      </div>
+      <div class="step reveal d3">
+        <div class="step-num">3</div>
+        <h3>Approve the Quote</h3>
+        <p>You receive a clear, upfront quote before any work begins. We never start without your go-ahead.</p>
+      </div>
+      <div class="step reveal d4">
+        <div class="step-num">4</div>
+        <h3>Pick Up &amp; Drive</h3>
+        <p>Your vehicle is ready on time, backed by our guarantee on parts and labor. Drive away with confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label">What We Do</p>
+      <h2 class="section-title">Full-Service Repair for<br/>Every Make &amp; Model</h2>
+      <p>From routine maintenance to complex engine work — if it rolls on four wheels, Mr. Cook can fix it.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal d1">
+        <div class="service-icon"><svg><use href="#i-engine"/></svg></div>
+        <h3>Engine Repair</h3>
+        <p>Complex engine diagnostics and repairs handled with precision — including jobs other shops have given up on.</p>
+        <ul class="service-list">
+          <li><svg><use href="#i-check"/></svg>Engine diagnostics &amp; tune-ups</li>
+          <li><svg><use href="#i-check"/></svg>Head gasket &amp; timing repairs</li>
+          <li><svg><use href="#i-check"/></svg>Water pump replacements</li>
+          <li><svg><use href="#i-check"/></svg>Engine mounts &amp; seals</li>
+        </ul>
+      </div>
+      <div class="service-card reveal d2">
+        <div class="service-icon"><svg><use href="#i-oil"/></svg></div>
+        <h3>Oil &amp; Fluid Services</h3>
+        <p>Regular maintenance that keeps your engine running clean and your car living longer.</p>
+        <ul class="service-list">
+          <li><svg><use href="#i-check"/></svg>Oil &amp; filter changes</li>
+          <li><svg><use href="#i-check"/></svg>Transmission fluid service</li>
+          <li><svg><use href="#i-check"/></svg>Coolant flush &amp; fill</li>
+          <li><svg><use href="#i-check"/></svg>Power steering fluid service</li>
+        </ul>
+      </div>
+      <div class="service-card reveal d3">
+        <div class="service-icon"><svg><use href="#i-brake"/></svg></div>
+        <h3>Brakes &amp; Safety</h3>
+        <p>From squealing pads to full brake system overhauls — your safety always comes first.</p>
+        <ul class="service-list">
+          <li><svg><use href="#i-check"/></svg>Brake pad &amp; rotor replacement</li>
+          <li><svg><use href="#i-check"/></svg>Brake fluid flushes</li>
+          <li><svg><use href="#i-check"/></svg>Caliper &amp; line repairs</li>
+          <li><svg><use href="#i-check"/></svg>ABS system diagnostics</li>
+        </ul>
+      </div>
+      <div class="service-card reveal d1">
+        <div class="service-icon"><svg><use href="#i-bolt"/></svg></div>
+        <h3>Fuel &amp; Steering Systems</h3>
+        <p>Fuel delivery issues and power steering problems resolved efficiently and affordably.</p>
+        <ul class="service-list">
+          <li><svg><use href="#i-check"/></svg>Fuel pump replacement</li>
+          <li><svg><use href="#i-check"/></svg>Fuel injector cleaning</li>
+          <li><svg><use href="#i-check"/></svg>Power steering pump repair</li>
+          <li><svg><use href="#i-check"/></svg>Rack &amp; pinion service</li>
+        </ul>
+      </div>
+      <div class="service-card reveal d2">
+        <div class="service-icon"><svg><use href="#i-battery"/></svg></div>
+        <h3>Electrical &amp; Battery</h3>
+        <p>Modern vehicles are complex — we have the tools and know-how to solve electrical gremlins fast.</p>
+        <ul class="service-list">
+          <li><svg><use href="#i-check"/></svg>Battery testing &amp; replacement</li>
+          <li><svg><use href="#i-check"/></svg>Alternator &amp; starter repair</li>
+          <li><svg><use href="#i-check"/></svg>Check engine light diagnosis</li>
+          <li><svg><use href="#i-check"/></svg>Wiring &amp; fuse repairs</li>
+        </ul>
+      </div>
+      <div class="service-card reveal d3">
+        <div class="service-icon"><svg><use href="#i-inspect"/></svg></div>
+        <h3>Inspections &amp; Diagnostics</h3>
+        <p>Comprehensive multi-point inspections and computer diagnostics to catch problems before they become expensive.</p>
+        <ul class="service-list">
+          <li><svg><use href="#i-check"/></svg>Pre-purchase inspections</li>
+          <li><svg><use href="#i-check"/></svg>OBD-II computer diagnostics</li>
+          <li><svg><use href="#i-check"/></svg>Emissions readiness check</li>
+          <li><svg><use href="#i-check"/></svg>Suspension &amp; steering inspection</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY INDEPENDENT ===== -->
+<section id="why">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label" style="color:var(--orange)">The Difference</p>
+      <h2 class="section-title light">Why Choose an Independent Shop<br/>Over a Dealership?</h2>
+      <p>Big chains and dealers aren't your only option — and they're often not your best one.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card bad reveal rl">
+        <div class="why-card-header">
+          <svg><use href="#i-x"/></svg>
+          <h3>Dealerships &amp; Chain Shops</h3>
+        </div>
+        <ul class="why-list">
+          <li><svg><use href="#i-x"/></svg>Inflated labor rates and unnecessary upsells</li>
+          <li><svg><use href="#i-x"/></svg>Technicians rotating — no consistent mechanic for your car</li>
+          <li><svg><use href="#i-x"/></svg>Long wait times and hard-to-reach service advisors</li>
+          <li><svg><use href="#i-x"/></svg>Expensive "diagnostic fees" before any work begins</li>
+          <li><svg><use href="#i-x"/></svg>Corporate quotas drive unnecessary repairs</li>
+          <li><svg><use href="#i-x"/></svg>You're a ticket number, not a valued customer</li>
+        </ul>
+      </div>
+      <div class="why-card good reveal rr">
+        <div class="why-card-header">
+          <svg><use href="#i-check"/></svg>
+          <h3>Ernest Cook Automotive</h3>
+        </div>
+        <ul class="why-list">
+          <li><svg><use href="#i-check"/></svg>Competitive, fair pricing with no hidden fees</li>
+          <li><svg><use href="#i-check"/></svg>Mr. Cook personally works on your vehicle every time</li>
+          <li><svg><use href="#i-check"/></svg>Same-day or next-day turnaround on most repairs</li>
+          <li><svg><use href="#i-check"/></svg>Free diagnosis when you bring parts — we work with you</li>
+          <li><svg><use href="#i-check"/></svg>Honest recommendations — only fix what actually needs fixing</li>
+          <li><svg><use href="#i-check"/></svg>BBB A+ rated · 110+ five-star Google reviews</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap rl reveal">
+        <img
+          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85"
+          alt="Mechanic at work"
+          class="about-img"
+        />
+        <div class="about-badge">
+          <strong>A+</strong>
+          <span>BBB Rated</span>
+        </div>
+      </div>
+      <div class="about-text rr reveal">
+        <p class="label">About the Shop</p>
+        <h2 class="section-title">Built on Honesty.<br/>Driven by Expertise.</h2>
+        <p>Ernest Cook Automotive was founded on a simple idea: treat every customer's car like it's your own. Mr. Cook has built his reputation in the Cobb County area by delivering consistent, honest service that keeps customers coming back — and referring their friends and family.</p>
+        <p>Unlike big-box chains, when you bring your vehicle to Ernest Cook Automotive, you're getting the owner's personal attention every single time. Mr. Cook has successfully resolved issues that other mechanics couldn't crack, earning the trust of customers across the Austell area and beyond.</p>
+        <p>The shop is known throughout Cobb County for fair pricing, thorough explanations, and guaranteed work. Whether you drive a domestic or import, a daily driver or something special, Mr. Cook brings the same level of care and professionalism to every job.</p>
+        <ul class="about-checks">
+          <li><svg><use href="#i-check"/></svg>Personally overseen by owner Ernest Cook on every repair</li>
+          <li><svg><use href="#i-check"/></svg>Solves problems other shops couldn't diagnose</li>
+          <li><svg><use href="#i-check"/></svg>Guarantees parts and labor on all completed work</li>
+          <li><svg><use href="#i-check"/></svg>Upfront, honest quotes before any work begins</li>
+          <li><svg><use href="#i-check"/></svg>BBB A+ accredited · Nextdoor recommended</li>
+          <li><svg><use href="#i-check"/></svg>Proudly serving the Cobb County community</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section id="reviews">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label">Customer Reviews</p>
+      <h2 class="section-title light">What Our Customers Say</h2>
+      <p>Over 110 real Google reviews from real Cobb County drivers.</p>
+    </div>
+    <div class="review-stars-header reveal">
+      <div class="stars-row">
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+      </div>
+      <span><strong>4.5</strong> out of 5 · <strong>110 reviews</strong> on Google</span>
+    </div>
+    <div class="pullquote reveal">
+      <blockquote>"This shop has probably the most earnest mechanics I've ever met. Willing to do the job big or small, especially if you bring parts. Ernest is very communicative and honest. More than fair for a guy that does what he loves."</blockquote>
+      <cite>
+        <div class="stars-row" style="margin-right:4px">
+          <svg style="width:14px;height:14px"><use href="#i-star"/></svg>
+          <svg style="width:14px;height:14px"><use href="#i-star"/></svg>
+          <svg style="width:14px;height:14px"><use href="#i-star"/></svg>
+          <svg style="width:14px;height:14px"><use href="#i-star"/></svg>
+          <svg style="width:14px;height:14px"><use href="#i-star"/></svg>
+        </div>
+        <strong>Google Reviewer</strong> · November 2025
+      </cite>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal d1">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <strong>Melanin Monroe Cornileus LLC</strong>
+            <span>3 months ago · Google</span>
+          </div>
+          <div class="review-card-stars">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+        </div>
+        <p>"Excellent service: fair, honest pricing, best service I've had in a long time. I'll be going here for my mechanical needs."</p>
+      </div>
+      <div class="review-card reveal d2">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <strong>Darryl Perry</strong>
+            <span>9 months ago · Google</span>
+          </div>
+          <div class="review-card-stars">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+        </div>
+        <p>"Outstanding service!! Very professional and very knowledgeable. I recommend Ernest Cook Automotive to anyone needing engine repair — you'll be glad you did!!!"</p>
+      </div>
+      <div class="review-card reveal d3">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <strong>Community Member</strong>
+            <span>July 2022 · Google</span>
+          </div>
+          <div class="review-card-stars">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+        </div>
+        <p>"Ernest Cook guarantees the parts and work on vehicles he repairs. He is very upfront and honest and goes the extra mile in providing the lowest cost to his customers."</p>
+      </div>
+      <div class="review-card reveal d1">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <strong>Repeat Customer</strong>
+            <span>Cobb County, GA</span>
+          </div>
+          <div class="review-card-stars">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+        </div>
+        <p>"Mr. Cook has a deep understanding of various makes and models and has successfully resolved issues that other mechanics could not. I trust him completely."</p>
+      </div>
+      <div class="review-card reveal d2">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <strong>Nextdoor Neighbor</strong>
+            <span>Powder Springs area</span>
+          </div>
+          <div class="review-card-stars">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+        </div>
+        <p>"He's been my go-to mechanic for years. Fair pricing, quick turnaround, and he always explains exactly what he did and why. Wouldn't trust my car with anyone else."</p>
+      </div>
+      <div class="review-card reveal d3">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <strong>First-Time Customer</strong>
+            <span>Austell, GA</span>
+          </div>
+          <div class="review-card-stars">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+        </div>
+        <p>"Brought my car in for an issue two other shops misdiagnosed. Mr. Cook found it immediately and had it fixed same day at half the price I was quoted elsewhere. Incredible."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label">Common Questions</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p>Everything you need to know before bringing your car in.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Do I need an appointment, or can I walk in?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Walk-ins are welcome during our business hours, Monday through Friday from 9:00 AM to 6:00 PM. While we do our best to accommodate everyone, calling ahead at (678) 464-0571 is always a great idea to ensure we can get to your vehicle quickly. Mr. Cook works hard to minimize your wait time.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          What if I don't know what's wrong with my car?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">That's exactly why we're here. Just describe what you're experiencing — the noise, the warning light, the smell — and Mr. Cook will take it from there. We perform thorough diagnostics and explain our findings in plain language, so you always know exactly what's happening with your vehicle before any decision is made.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Do you work on all car brands and models?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Yes — we service all makes and models, both domestic and import. From Ford and Chevy to Honda, Toyota, BMW, and beyond, Ernest Cook Automotive has the experience and tools to handle them all. Mr. Cook's breadth of knowledge across vehicle types is one of the things that sets this shop apart.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          How long do repairs usually take?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Many routine services and common repairs are completed same day or next day. More complex jobs — like engine rebuilds or multi-system diagnostics — may take longer, but we'll always give you a realistic timeline upfront. Customers consistently praise our prompt turnaround times in their reviews.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Will you call me before starting work or adding costs?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">Absolutely — always. We will never begin work or exceed a quoted price without calling you first for approval. Mr. Cook believes in full transparency: you'll know the cost before a single wrench is turned. There are no surprise bills at Ernest Cook Automotive.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          What forms of payment do you accept?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">We accept cash, major credit and debit cards. We also welcome customers who bring their own parts — in those cases, we charge labor only, which can be a great way to save money on your repair. Give us a call at (678) 464-0571 if you have questions about pricing or payment before you come in.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Can I get a second opinion on a quote from another shop?
+          <svg><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">We strongly encourage it. Bring in your existing quote and Mr. Cook will give you an honest assessment — whether our price is better, the diagnosis is correct, or something was missed. Many of our best long-term customers found us exactly this way. We'd rather earn your trust with honesty than pressure you into anything.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICE AREA ===== -->
+<section id="area">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label">Service Area</p>
+      <h2 class="section-title">Serving Cobb County &amp; Surrounding Areas</h2>
+      <p>Located on Austell Powder Springs Rd SW — easily accessible from across the western metro Atlanta area.</p>
+    </div>
+    <div class="area-grid">
+      <div class="area-map-card reveal rl">
+        <div class="area-map-bg"></div>
+        <div class="area-map-content">
+          <svg><use href="#i-pin"/></svg>
+          <h3>Austell, GA 30106</h3>
+          <p>4712 Austell Powder Springs Rd SW</p>
+          <br/>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Ernest+Cook+Automotive,+4712+Austell+Powder+Springs+Rd+SW,+Austell,+GA+30106" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:12px; display:inline-flex;">
+            <svg><use href="#i-arrow"/></svg>Get Directions
+          </a>
+        </div>
+      </div>
+      <div class="area-neighborhoods reveal rr">
+        <div class="area-neighborhoods">
+          <div class="neighborhood"><strong>Powder Springs</strong><span>~3 min</span></div>
+          <div class="neighborhood"><strong>Austell</strong><span>~2 min</span></div>
+          <div class="neighborhood"><strong>Marietta</strong><span>~12 min</span></div>
+          <div class="neighborhood"><strong>Smyrna</strong><span>~15 min</span></div>
+          <div class="neighborhood"><strong>Douglasville</strong><span>~14 min</span></div>
+          <div class="neighborhood"><strong>Kennesaw</strong><span>~18 min</span></div>
+          <div class="neighborhood"><strong>Lithia Springs</strong><span>~8 min</span></div>
+          <div class="neighborhood"><strong>Mableton</strong><span>~10 min</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BAND ===== -->
+<section id="cta-band">
+  <div class="container">
+    <h2>Ready to Get Your Car Fixed Right?</h2>
+    <p>Call us now — honest service, fair prices, same-week availability.</p>
+    <a href="tel:6784640571" class="cta-phone">(678) 464-0571</a>
+    <div>
+      <span class="hours-note">
+        <svg><use href="#i-clock"/></svg>
+        Open Mon – Fri · 9:00 AM – 6:00 PM
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="label">Get In Touch</p>
+      <h2 class="section-title">Hours &amp; Contact</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal rl">
+        <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:4px;">Business Hours</h3>
+        <table class="hours-table">
+          <tr class="open"><td>Monday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr class="open"><td>Tuesday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr class="open"><td>Wednesday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr class="open"><td>Thursday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr class="open"><td>Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Saturday</td><td>Closed</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg><use href="#i-phone"/></svg></div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:6784640571" style="color:var(--orange);font-weight:700;">(678) 464-0571</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg><use href="#i-pin"/></svg></div>
+            <div>
+              <h4>Address</h4>
+              <p>4712 Austell Powder Springs Rd SW<br/>Austell, GA 30106</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg><use href="#i-shield"/></svg></div>
+            <div>
+              <h4>Accreditation</h4>
+              <p>BBB A+ Rated Business · Cobb County</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal rr">
+        <h3>Request a Callback</h3>
+        <p>Fill out the form and Mr. Cook will get back to you shortly.</p>
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="John Smith" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="(678) 555-0100" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Your Vehicle</label>
+            <input type="text" placeholder="e.g. 2018 Toyota Camry" />
+          </div>
+          <div class="form-group">
+            <label>Describe the Issue</label>
+            <textarea placeholder="Tell us what's going on with your vehicle — we'll be in touch to schedule..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <svg><use href="#i-arrow"/></svg>
+            Send My Request
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-mark">
+          <svg><use href="#i-wrench"/></svg>
+        </div>
+        <h3>Ernest Cook Automotive</h3>
+        <p class="tagline">Honest Work. Fair Prices. Guaranteed.</p>
+        <p>Serving the Cobb County community with expert auto repair and honest, transparent service. All makes and models. No surprises.</p>
+        <a href="tel:6784640571" class="footer-phone">(678) 464-0571</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Engine Repair</a></li>
+          <li><a href="#services">Oil &amp; Fluid Services</a></li>
+          <li><a href="#services">Brake Service</a></li>
+          <li><a href="#services">Fuel Systems</a></li>
+          <li><a href="#services">Electrical &amp; Battery</a></li>
+          <li><a href="#services">Diagnostics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#about">About the Shop</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#area">Service Area</a></li>
+          <li><a href="#how">How It Works</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <ul>
+          <li><a href="#">4712 Austell Powder Springs Rd SW</a></li>
+          <li><a href="#">Austell, GA 30106</a></li>
+          <li><a href="#">Mon–Fri: 9AM – 6PM</a></li>
+          <li><a href="#">Sat–Sun: Closed</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&destination=Ernest+Cook+Automotive,+4712+Austell+Powder+Springs+Rd+SW,+Austell,+GA+30106" target="_blank" rel="noopener">Get Directions →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Ernest Cook Automotive · Austell, GA · All rights reserved</span>
+      <div class="footer-stars">
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <svg><use href="#i-star"/></svg>
+        <span style="color:rgba(255,255,255,.4); margin-left:6px;">4.5 Stars · 110+ Google Reviews</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+  // Mobile menu toggle
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // FAQ accordion
+  function toggleFAQ(btn) {
+    const item = btn.closest('.faq-item');
+    const answer = item.querySelector('.faq-a');
+    const isOpen = item.classList.contains('open');
+    // Close all
+    document.querySelectorAll('.faq-item.open').forEach(el => {
+      el.classList.remove('open');
+      el.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal, .rl, .rr').forEach(el => observer.observe(el));
+
+  // Animated counters
+  function animateCounters() {
+    document.querySelectorAll('[data-count]').forEach(el => {
+      const target = +el.dataset.count;
+      let current = 0;
+      const step = target / 60;
+      const timer = setInterval(() => {
+        current += step;
+        if (current >= target) { current = target; clearInterval(timer); }
+        el.textContent = Math.floor(current) + '+';
+      }, 16);
+    });
+  }
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCounters();
+        statsObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.5 });
+  const statsEl = document.querySelector('#stats');
+  if (statsEl) statsObserver.observe(statsEl);
+
+  // Form submit (demo)
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '✓ Request Sent! We\'ll Call You Soon.';
+    btn.style.background = '#16a34a';
+    btn.disabled = true;
+  }
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
